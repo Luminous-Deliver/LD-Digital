@@ -43,13 +43,6 @@ export const ServiceSchema = ({
           "@id": "https://digital.luminousanddeliver.co.uk/#organization",
         },
       },
-      aggregateRating: {
-        "@type": "AggregateRating",
-        ratingValue: "4.9",
-        reviewCount: "3",
-        bestRating: "5",
-        worstRating: "1",
-      },
     };
 
     const schemaId = `service-schema-${name.toLowerCase().replace(/\s+/g, "-")}`;

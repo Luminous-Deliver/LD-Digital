@@ -181,57 +181,6 @@ export const ProfessionalServiceSchema = () => {
           },
         ],
       },
-      aggregateRating: {
-        "@type": "AggregateRating",
-        ratingValue: "4.9",
-        reviewCount: "3",
-        bestRating: "5",
-        worstRating: "1",
-      },
-      review: [
-        {
-          "@type": "Review",
-          reviewRating: {
-            "@type": "Rating",
-            ratingValue: "5",
-            bestRating: "5",
-          },
-          author: {
-            "@type": "Person",
-            name: "Sarah Mitchell",
-          },
-          reviewBody:
-            "Absolutely fantastic service! They built my salon website in just 5 days and the AI chatbot has been a game-changer for bookings.",
-        },
-        {
-          "@type": "Review",
-          reviewRating: {
-            "@type": "Rating",
-            ratingValue: "5",
-            bestRating: "5",
-          },
-          author: {
-            "@type": "Person",
-            name: "James Thompson",
-          },
-          reviewBody:
-            "Best investment I've made for my plumbing business. Professional website and the voice agent handles calls when I'm on jobs.",
-        },
-        {
-          "@type": "Review",
-          reviewRating: {
-            "@type": "Rating",
-            ratingValue: "5",
-            bestRating: "5",
-          },
-          author: {
-            "@type": "Person",
-            name: "Maria Garcia",
-          },
-          reviewBody:
-            "Our restaurant website looks amazing and the online booking system has increased reservations by 40%. Highly recommend L&D Digital.",
-        },
-      ],
       sameAs: [
         "https://twitter.com/lddigital",
         "https://www.linkedin.com/company/luminous-and-deliver",

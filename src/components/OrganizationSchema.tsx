@@ -89,12 +89,6 @@ export const OrganizationSchema = () => {
           },
         ],
       },
-      aggregateRating: {
-        "@type": "AggregateRating",
-        ratingValue: "4.9",
-        reviewCount: "3",
-        bestRating: "5",
-      },
       founder: {
         "@type": "Person",
         name: "Abdul M Taher",

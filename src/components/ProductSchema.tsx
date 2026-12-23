@@ -10,10 +10,6 @@ interface ProductSchemaProps {
     priceValidUntil?: string;
     url?: string;
   }[];
-  aggregateRating?: {
-    ratingValue: number;
-    reviewCount: number;
-  };
   category?: string;
 }
 
@@ -23,7 +19,6 @@ export const ProductSchema = ({
   image,
   brand = "L&D Digital",
   offers,
-  aggregateRating,
   category,
 }: ProductSchemaProps) => {
   const schema = {
@@ -49,15 +44,6 @@ export const ProductSchema = ({
         name: "L&D Digital",
       },
     })),
-    ...(aggregateRating && {
-      aggregateRating: {
-        "@type": "AggregateRating",
-        ratingValue: aggregateRating.ratingValue,
-        reviewCount: aggregateRating.reviewCount,
-        bestRating: 5,
-        worstRating: 1,
-      },
-    }),
   };
 
   return (

@@ -4,7 +4,6 @@ import Footer from "@/components/Footer";
 import { SEO } from "@/components/SEO";
 import { ProductSchema } from "@/components/ProductSchema";
 import { BreadcrumbNav } from "@/components/BreadcrumbNav";
-import { ReviewSchema } from "@/components/ReviewSchema";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
 import {
@@ -278,10 +277,8 @@ const AiPackage = () => {
           { price: 75, priceCurrency: "GBP", url: "https://digital.luminousanddeliver.co.uk/ai-package" },
           { price: 100, priceCurrency: "GBP", url: "https://digital.luminousanddeliver.co.uk/ai-package" },
         ]}
-        aggregateRating={{ ratingValue: 4.9, reviewCount: 3 }}
       />
       <Navigation darkHero />
-      <ReviewSchema ratingValue="4.9" reviewCount="3" />
 
       <main className="flex-1">
         {/* Hero Section */}

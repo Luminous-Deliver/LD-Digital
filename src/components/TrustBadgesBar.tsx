@@ -1,11 +1,10 @@
-import { MapPin, Clock, ShieldCheck, Unlock, Star, MessageCircle } from "lucide-react";
+import { MapPin, Clock, ShieldCheck, Unlock, MessageCircle } from "lucide-react";
 
 const items = [
   { icon: MapPin, name: "UK-Based Team", sub: "East London, not offshore" },
   { icon: Clock, name: "1–14 Day Delivery", sub: "Fast, reliable turnaround" },
   { icon: ShieldCheck, name: "14-Day Guarantee", sub: "Money-back if not happy" },
   { icon: Unlock, name: "No Lock-in", sub: "Cancel any time, no fees" },
-  { icon: Star, name: "4.9★ Rated", sub: "By real UK clients" },
   { icon: MessageCircle, name: "Free Consultation", sub: "No commitment required" },
 ];
 

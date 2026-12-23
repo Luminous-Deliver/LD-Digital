@@ -5,7 +5,6 @@ import {
   MessageCircle,
   Globe,
   Bot,
-  Star,
   CheckCircle2,
   ArrowRight,
   ChevronDown,
@@ -37,7 +36,6 @@ import { AnimatedSection } from "@/components/AnimatedSection";
 import CtaCard from "@/components/CtaCard";
 import { useParallax } from "@/hooks/useParallax";
 import { SEO } from "@/components/SEO";
-import { ReviewSchema } from "@/components/ReviewSchema";
 import { HomepageFAQSchema, homepageFaqs } from "@/components/schemas/HomepageFAQSchema";
 import { VideoSchema } from "@/components/VideoSchema";
 import { SiteNavigationSchema } from "@/components/SiteNavigationSchema";
@@ -147,7 +145,6 @@ const Index = () => {
         keywords="web design East London, web designer Stratford London, SEO agency East London, AI automation London, affordable web design London, L and D Digital, Luminous and Deliver"
         canonicalUrl="https://digital.luminousanddeliver.co.uk/"
       />
-      <ReviewSchema ratingValue="4.9" reviewCount="3" />
       <VideoSchema
         name="L&D Digital - Professional Web Development London"
         description="Professional websites and AI automation that capture leads and book clients 24/7. Websites from £200, AI from £50/month. Built for UK businesses, delivered in 1-14 days."
@@ -278,16 +275,7 @@ const Index = () => {
 
             {/* Trust line under CTAs, honest signals only */}
             <motion.p variants={heroItem} className="text-xs sm:text-sm text-slate-200 mb-7 sm:mb-8">
-              <a
-                href="https://g.page/r/CV1yY8JP6yoIEAI/review"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="underline-offset-2 hover:underline inline-flex items-center gap-1"
-              >
-                <Star className="h-3.5 w-3.5 text-amber-400 fill-amber-400" />
-                <span className="font-semibold text-white">4.9/5</span> on Google ↗
-              </a>{" "}
-              · Google-verified business · Stratford, East London
+              Google-verified business · Stratford, East London
             </motion.p>
 
             {/* Service pills */}
@@ -300,7 +288,7 @@ const Index = () => {
               ))}
             </motion.div>
 
-            {/* Quick stats, complements trust line above (no duplicate rating) */}
+            {/* Quick stats, complements trust line above */}
             <motion.div variants={heroItem} className="flex flex-wrap items-center justify-center gap-x-4 sm:gap-x-6 gap-y-2 text-xs sm:text-sm text-slate-200">
               <div className="flex items-center gap-1.5">
                 <MessageCircle className="h-3.5 w-3.5 sm:h-4 sm:w-4 text-teal-400 shrink-0" />
